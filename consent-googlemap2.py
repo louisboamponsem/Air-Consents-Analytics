@@ -1248,7 +1248,7 @@ def render_header():
         <div class="left">
           <img class="logo" src="data:image/png;base64,{LOGO_B64}" alt="Auckland Council">
           <div><h1>Air Discharge Consent Analytics</h1>
-          <p class="sub">Analyse Auckland Unitary Plan air-discharge consents directly from decision and specialist memo PDFs.</p></div>
+          <p class="sub">Analyse Auckland Unitary Plan air discharge consents directly from decision and specialist memo PDFs.</p></div>
         </div>
         <span class="chip">Consent conditions from decision</span><span class="chip">Years, rules, details: memo PDF</span>
         <span class="chip">Source-grounded outputs</span>
